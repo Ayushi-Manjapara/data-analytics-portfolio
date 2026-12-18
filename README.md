@@ -18,3 +18,16 @@ town-level price differences, property age, and storey ranges.
 - Year-on-year price comparisons
 
 [View project](https://github.com/Ayushi-Manjapara/hdb-resale-analysis)
+
+### AI Diffusion & AI Jobs Market Analysis
+
+Explores the relationship between AI adoption across economies and AI job market trends, including salary premiums, average salaries, and demand for LLM-specialised roles.
+
+**Tools:** R
+
+**Techniques used**
+- Data quality assessment and preparation
+- Data analysis and reporting
+- Communicating insights through charts and dashboards using ggplot
+
+[View project](https://github.com/Ayushi-Manjapara/ai-diffusion-vs-ai-wages)
