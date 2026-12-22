@@ -19,6 +19,25 @@ town-level price differences, property age, and storey ranges.
 
 [View project](https://github.com/Ayushi-Manjapara/hdb-resale-analysis)
 
+### Online Retail Sales & Customer Segmentation Analysis
+
+An analysis of online retail transactions from December 2010 to December 2011, exploring revenue trends, product performance, customer purchasing behaviour, return rates, and customer segmentation using RFM analysis.
+
+Tableau was used to create an interactive dashboard. 
+
+**Tools:** Python (Pandas, Matplotlib), Tableau
+
+**Techniques used**
+- Data quality assessment and data cleaning
+- Exploratory data analysis (EDA)
+- Feature engineering and revenue analysis
+- Product and customer performance analysis
+- Return rate analysis
+- RFM analysis (Recency, Frequency, Monetary)
+- Customer segmentation and business insights
+
+[View project](https://github.com/Ayushi-Manjapara/online-retail-customer-analysis)
+
 ### AI Diffusion & AI Jobs Market Analysis
 
 Explores the relationship between AI adoption across economies and AI job market trends, including salary premiums, average salaries, and demand for LLM-specialised roles.
