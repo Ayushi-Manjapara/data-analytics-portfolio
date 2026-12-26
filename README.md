@@ -38,6 +38,8 @@ Tableau was used to create an interactive dashboard.
 
 [View project](https://github.com/Ayushi-Manjapara/online-retail-customer-analysis)
 
+[View Dashboard](https://public.tableau.com/shared/SF9S9NTFW?:display_count=n&:origin=viz_share_link)
+
 ### AI Diffusion & AI Jobs Market Analysis
 
 Explores the relationship between AI adoption across economies and AI job market trends, including salary premiums, average salaries, and demand for LLM-specialised roles.
